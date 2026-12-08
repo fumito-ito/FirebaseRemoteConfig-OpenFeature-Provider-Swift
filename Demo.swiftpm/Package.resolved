@@ -122,8 +122,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/open-feature/swift-sdk.git",
       "state" : {
-        "revision" : "114321e376b3d80e6623c5cbd7e8bcef9c6a86d2",
-        "version" : "0.0.2"
+        "revision" : "210b9391fd6c73d3147eca131fbcbc549911a7f2",
+        "version" : "0.7.1"
       }
     }
   ],
